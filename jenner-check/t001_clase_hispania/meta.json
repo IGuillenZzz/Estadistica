@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_clase_hispania",
+  "source_file": "1. Fundamentos SAS/Ej1.sas",
+  "source_blob_sha": "c80e2ab38ea55125f0da7dfe0aa031d04409d16d",
+  "source_commit": "1f97b22788e94e1187c35284db80bc386c6d8b5d",
+  "notes": "Exercise 1 (clase de baile): script unchanged except libname lib \"path\" -> libname lib \".\"; data is the script's own inline cards block."
+}

@@ -1,0 +1,45 @@
+                                                   The Jenner System               06:57 Monday, November 30, 2026     1
+
+                                                  The MEANS Procedure
+
+                                            N
+                              sexo        Obs    Variable            Mean         Std Dev
+                              -----------------------------------------------------------
+                              F             9    peso          40.5500000       8.7227612
+                                                 altura       153.8957778      12.7465519
+
+                              M            10    peso          49.0275000      10.2272339
+                                                 altura       162.3314000      12.5423601
+                              -----------------------------------------------------------
+
+                                                   The Jenner System               06:57 Monday, November 30, 2026     2
+
+PROC GPLOT Output
+Data: LIB.CLASE_HISPANIA
+
+Variables: nombre, sexo, edad, altura, peso
+
+    nombre        sexo        edad      altura        peso
+----------  ----------  ----------  ----------  ----------
+     JOYCE           F          11     130.302      22.725
+    LOUISE           F          12     143.002       34.65
+     JAMES           M          12     145.542       37.35
+     ALICE           F          13      143.51        37.8
+   JEFFREY           M          13      158.75        37.8
+      JANE           F          12     151.892      38.025
+    THOMAS           M          11      146.05       38.25
+      JUDY           F          14     163.322        40.5
+   BARBARA           F          13     165.862        44.1
+      JOHN           M          12      149.86      44.775
+     CAROL           F          14     159.512      46.125
+     HENRY           M          14      161.29      46.125
+      MARY           F          15      168.91        50.4
+   WILLIAM           M          15      168.91        50.4
+    ALFRED           M          14      175.26      50.625
+     JANET           F          15      158.75      50.625
+    ROBERT           M          12     164.592        57.6
+    RONALD           M          15      170.18       59.85
+    PHILIP           M          16      182.88        67.5
+
+altura: N=19, Min=130.302, Max=182.88, Mean=158.3356, Sum=3008.376
+peso: N=19, Min=22.725, Max=67.5, Mean=45.0118, Sum=855.225
